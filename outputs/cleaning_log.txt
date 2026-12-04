@@ -1,0 +1,11 @@
+Input rows: 11
+Standardized headers to lowercase snake_case.
+Missing values before parsing: order_date=0, quantity=0, region=1, sale_id=0, unit_price=1
+Converted order_date; 1 invalid nonblank value(s) became missing.
+Converted quantity; 1 invalid nonblank value(s) became missing.
+Converted unit_price; 1 invalid nonblank value(s) became missing.
+Dropped rows missing a sale ID, valid date or positive whole quantity: 2
+Removed duplicate rows: 1
+Imputed 2 missing unit prices using the median (77.50).
+Filled missing regions with 'Unknown': 1
+Cleaned rows: 8

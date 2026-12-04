@@ -1,0 +1,6 @@
+sale_id,order_date,region,sales_amount
+S101,2026-01-05,North,240.0
+S102,2026-01-08,South,240.0
+S103,2026-01-09,East,1200.0
+S104,2026-01-11,Unknown,200.0
+S105,2026-01-13,North,387.5
